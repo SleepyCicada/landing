@@ -1,0 +1,14 @@
+.footer{
+text-align: center;
+padding: 60px;
+background-color: rgb(151, 179, 206);
+}
+
+.social-networks{
+padding: 16px;
+}
+
+.footer a{
+  font-size: 40px;
+  color: rgb(246, 248, 248);
+}
